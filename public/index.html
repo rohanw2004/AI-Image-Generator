@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Al Image Generator</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+<h1>Al Image Generator</h1>
+<label for="modelSelect">Choose Model:</label>
+<select id="modelSelect">
+    <option value="stabilityai/stable-diffusion-2">Stable Diffusion 2</option>
+    <option value="runwayml/stable-diffusion-v1-5">Stable Diffusion v1.5</option>
+    <option value="prompthero/openjourney-v4">OpenJourney v4</option>
+    <option value="SG161222/Realistic_Vision_V5.1_noVAE">Realistic Vision</option>
+</select>
+<input type="text" id="prompt" placeholder="Enter your prompt...">
+<button id="generateBtn"> Generate</button>
+<div class="suggestions">
+<button class="suggest-btn"> Beautiful Sunset</button>
+<button class="suggest-btn"> Cyberpunk Dragon</button>
+<button class="suggest-btn"> Futuristic Island</button>
+</div>
+<div class="image-container">
+<div id="loading"> Generating Image...</div>
+<img id="outputImage" src="" alt="Generated Image">
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
